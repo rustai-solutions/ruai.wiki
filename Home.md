@@ -7,3 +7,9 @@ Welcome to the ruai wiki!
 - support CPU
 - support WebAssembly
 
+## Related Projects
+
+- Burn
+- Candle
+
+Get best from them.
