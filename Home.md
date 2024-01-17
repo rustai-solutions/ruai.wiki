@@ -1,6 +1,6 @@
 Welcome to the ruai wiki!
 
-## Target
+## Targets
 
 - support Nvidia CUDA, tensor cores
 - support AMD ROCm
